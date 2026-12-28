@@ -1,0 +1,17 @@
+genus,records,annotated_complete_genome_n,annotated_complete_genome_median_nt,genus_specific_lower_bound_nt,complete_like_5800_n,complete_like_5800_pct,complete_like_genus_thr_n,complete_like_genus_thr_pct
+Carlavirus,3886,864,8499,7224,1036,26.66,1024,26.35
+Foveavirus,3614,779,8725,7416,1037,28.69,1026,28.39
+Trichovirus,3050,424,7254,6166,655,21.48,655,21.48
+Vitivirus,2244,225,7475,6354,709,31.6,698,31.11
+Capillovirus,1848,357,6811,5789,398,21.54,398,21.54
+Robigovirus,545,119,8397,7137,127,23.3,127,23.3
+Citrivirus,389,63,8776,7460,80,20.57,77,19.79
+Unclassified_or_other,303,56,8121,5800,101,33.33,101,33.33
+Banmivirus,272,56,7329.5,6230,61,22.43,61,22.43
+Tepovirus,71,23,6844,5817,53,74.65,53,74.65
+Prunevirus,44,25,8192,6963,28,63.64,28,63.64
+Chordovirus,13,6,8301,5800,11,84.62,11,84.62
+Divavirus,10,6,6956,5800,8,80,8,80
+Wamavirus,7,3,8372,5800,3,42.86,3,42.86
+Ravavirus,4,2,7106,5800,2,50,2,50
+Sustrivirus,2,1,8146,5800,2,100,2,100

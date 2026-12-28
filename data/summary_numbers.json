@@ -1,0 +1,1700 @@
+{
+  "retrieval_date": "2026-12-25",
+  "search_term": "Betaflexiviridae[Organism]",
+  "identified": 16581,
+  "excluded": {
+    "Sequence_length_lt_200nt": 209,
+    "Patent_sequence": 70
+  },
+  "excluded_total": 279,
+  "noise_term_breakdown": {},
+  "included": 16302,
+  "complete_like": 4311,
+  "complete_like_pct": 26.44,
+  "annotated_complete": 3086,
+  "size_range_only": 1225,
+  "partial": 11983,
+  "partial_pct": 73.51,
+  "outliers": 8,
+  "outliers_pct": 0.05,
+  "median_length_all": 885.0,
+  "median_length_complete_like": 8265.0,
+  "median_length_partial": 710.0,
+  "length_min": 200,
+  "length_max": 10287,
+  "n_genera": 16,
+  "n_named_genera": 15,
+  "unclassified_genus_n": 303,
+  "terminal_genus_only_n": 3469,
+  "legacy_vs_terminal_disagree_n": 7363,
+  "legacy_vs_terminal_compared_n": 11578,
+  "legacy_suspect_detail": [
+    {
+      "organism": "Grapevine virus L",
+      "legacy_name": "Vitivirus duodecimumvitis",
+      "taxonomy_terminal": "Vitivirus lambdavitis",
+      "n": 195
+    },
+    {
+      "organism": "Grapevine virus T",
+      "legacy_name": "Foveavirus tafae",
+      "taxonomy_terminal": "Foveavirus tafvitis",
+      "n": 136
+    },
+    {
+      "organism": "Hop mosaic virus",
+      "legacy_name": "Carlavirus humulimosaic",
+      "taxonomy_terminal": "Carlavirus humuli",
+      "n": 33
+    },
+    {
+      "organism": "actinidia virus B",
+      "legacy_name": "Vitivirus bactinidiae",
+      "taxonomy_terminal": "Vitivirus betactinidiae",
+      "n": 64
+    }
+  ],
+  "genera": [
+    {
+      "genus": "Carlavirus",
+      "n": 3886,
+      "pct": 23.84,
+      "complete_like_n": 1036,
+      "complete_like_pct_within_genus": 26.66,
+      "partial_n": 2847,
+      "outlier_n": 3,
+      "median_length": 947.5,
+      "n_organism_labels": 130,
+      "top_organism": "Cowpea mild mottle virus",
+      "top_organism_n": 877
+    },
+    {
+      "genus": "Foveavirus",
+      "n": 3614,
+      "pct": 22.17,
+      "complete_like_n": 1037,
+      "complete_like_pct_within_genus": 28.69,
+      "partial_n": 2573,
+      "outlier_n": 4,
+      "median_length": 1157.0,
+      "n_organism_labels": 34,
+      "top_organism": "Grapevine rupestris stem pitting-associated virus",
+      "top_organism_n": 2298
+    },
+    {
+      "genus": "Trichovirus",
+      "n": 3050,
+      "pct": 18.71,
+      "complete_like_n": 655,
+      "complete_like_pct_within_genus": 21.48,
+      "partial_n": 2395,
+      "outlier_n": 0,
+      "median_length": 676.5,
+      "n_organism_labels": 24,
+      "top_organism": "Grapevine Pinot gris virus",
+      "top_organism_n": 1585
+    },
+    {
+      "genus": "Vitivirus",
+      "n": 2244,
+      "pct": 13.77,
+      "complete_like_n": 709,
+      "complete_like_pct_within_genus": 31.6,
+      "partial_n": 1535,
+      "outlier_n": 0,
+      "median_length": 642.0,
+      "n_organism_labels": 37,
+      "top_organism": "Grapevine virus A",
+      "top_organism_n": 745
+    },
+    {
+      "genus": "Capillovirus",
+      "n": 1848,
+      "pct": 11.34,
+      "complete_like_n": 398,
+      "complete_like_pct_within_genus": 21.54,
+      "partial_n": 1450,
+      "outlier_n": 0,
+      "median_length": 714.0,
+      "n_organism_labels": 20,
+      "top_organism": "Capillovirus mali",
+      "top_organism_n": 916
+    },
+    {
+      "genus": "Robigovirus",
+      "n": 545,
+      "pct": 3.34,
+      "complete_like_n": 127,
+      "complete_like_pct_within_genus": 23.3,
+      "partial_n": 418,
+      "outlier_n": 0,
+      "median_length": 807.0,
+      "n_organism_labels": 10,
+      "top_organism": "Cherry green ring mottle virus",
+      "top_organism_n": 257
+    },
+    {
+      "genus": "Citrivirus",
+      "n": 389,
+      "pct": 2.39,
+      "complete_like_n": 80,
+      "complete_like_pct_within_genus": 20.57,
+      "partial_n": 309,
+      "outlier_n": 0,
+      "median_length": 1089.0,
+      "n_organism_labels": 10,
+      "top_organism": "Citrus leaf blotch virus",
+      "top_organism_n": 374
+    },
+    {
+      "genus": "Unclassified_or_other",
+      "n": 303,
+      "pct": 1.86,
+      "complete_like_n": 101,
+      "complete_like_pct_within_genus": 33.33,
+      "partial_n": 201,
+      "outlier_n": 1,
+      "median_length": 1240.0,
+      "n_organism_labels": 91,
+      "top_organism": "Yam virus Y",
+      "top_organism_n": 87
+    },
+    {
+      "genus": "Banmivirus",
+      "n": 272,
+      "pct": 1.67,
+      "complete_like_n": 61,
+      "complete_like_pct_within_genus": 22.43,
+      "partial_n": 211,
+      "outlier_n": 0,
+      "median_length": 312.0,
+      "n_organism_labels": 3,
+      "top_organism": "Banana mild mosaic virus",
+      "top_organism_n": 269
+    },
+    {
+      "genus": "Tepovirus",
+      "n": 71,
+      "pct": 0.44,
+      "complete_like_n": 53,
+      "complete_like_pct_within_genus": 74.65,
+      "partial_n": 18,
+      "outlier_n": 0,
+      "median_length": 6623.0,
+      "n_organism_labels": 28,
+      "top_organism": "Potato virus T",
+      "top_organism_n": 24
+    },
+    {
+      "genus": "Prunevirus",
+      "n": 44,
+      "pct": 0.27,
+      "complete_like_n": 28,
+      "complete_like_pct_within_genus": 63.64,
+      "partial_n": 16,
+      "outlier_n": 0,
+      "median_length": 7949.0,
+      "n_organism_labels": 7,
+      "top_organism": "apricot vein clearing associated virus",
+      "top_organism_n": 22
+    },
+    {
+      "genus": "Chordovirus",
+      "n": 13,
+      "pct": 0.08,
+      "complete_like_n": 11,
+      "complete_like_pct_within_genus": 84.62,
+      "partial_n": 2,
+      "outlier_n": 0,
+      "median_length": 8145.0,
+      "n_organism_labels": 8,
+      "top_organism": "Lettuce chordovirus 1",
+      "top_organism_n": 3
+    },
+    {
+      "genus": "Divavirus",
+      "n": 10,
+      "pct": 0.06,
+      "complete_like_n": 8,
+      "complete_like_pct_within_genus": 80.0,
+      "partial_n": 2,
+      "outlier_n": 0,
+      "median_length": 6942.0,
+      "n_organism_labels": 4,
+      "top_organism": "Hardenbergia virus A",
+      "top_organism_n": 4
+    },
+    {
+      "genus": "Wamavirus",
+      "n": 7,
+      "pct": 0.04,
+      "complete_like_n": 3,
+      "complete_like_pct_within_genus": 42.86,
+      "partial_n": 4,
+      "outlier_n": 0,
+      "median_length": 2664.0,
+      "n_organism_labels": 1,
+      "top_organism": "Watermelon virus A",
+      "top_organism_n": 7
+    },
+    {
+      "genus": "Ravavirus",
+      "n": 4,
+      "pct": 0.02,
+      "complete_like_n": 2,
+      "complete_like_pct_within_genus": 50.0,
+      "partial_n": 2,
+      "outlier_n": 0,
+      "median_length": 5940.5,
+      "n_organism_labels": 1,
+      "top_organism": "Ribes americanum virus A",
+      "top_organism_n": 4
+    },
+    {
+      "genus": "Sustrivirus",
+      "n": 2,
+      "pct": 0.01,
+      "complete_like_n": 2,
+      "complete_like_pct_within_genus": 100.0,
+      "partial_n": 0,
+      "outlier_n": 0,
+      "median_length": 8146.0,
+      "n_organism_labels": 1,
+      "top_organism": "Sugarcane striate mosaic-associated virus",
+      "top_organism_n": 2
+    }
+  ],
+  "n_organism_labels": 409,
+  "n_taxonomy_terminal_labels": 170,
+  "organism_binomial_form_n": 3128,
+  "organism_binomial_form_pct": 19.19,
+  "terminal_binomial_form_n": 12530,
+  "terminal_binomial_form_pct": 76.86,
+  "legacy_map_covered_n": 11591,
+  "legacy_map_covered_pct": 71.1,
+  "legacy_map_suspect_n": 428,
+  "top_organisms": [
+    {
+      "organism": "Grapevine rupestris stem pitting-associated virus",
+      "genus": "Foveavirus",
+      "n": 2298,
+      "pct": 14.1,
+      "complete_like_n": 684,
+      "complete_like_pct": 29.77,
+      "median_length": 928.0,
+      "top_host": "Vitis vinifera",
+      "top_sample_country": "South Africa",
+      "taxonomy_terminal": "Foveavirus rupestris"
+    },
+    {
+      "organism": "Grapevine Pinot gris virus",
+      "genus": "Trichovirus",
+      "n": 1585,
+      "pct": 9.72,
+      "complete_like_n": 339,
+      "complete_like_pct": 21.39,
+      "median_length": 588.0,
+      "top_host": "Vitis vinifera",
+      "top_sample_country": "Italy",
+      "taxonomy_terminal": "Trichovirus pinovitis"
+    },
+    {
+      "organism": "Trichovirus mali",
+      "genus": "Trichovirus",
+      "n": 1116,
+      "pct": 6.85,
+      "complete_like_n": 155,
+      "complete_like_pct": 13.89,
+      "median_length": 684.0,
+      "top_host": "Malus domestica",
+      "top_sample_country": "China",
+      "taxonomy_terminal": "Trichovirus"
+    },
+    {
+      "organism": "Foveavirus mali",
+      "genus": "Foveavirus",
+      "n": 1020,
+      "pct": 6.26,
+      "complete_like_n": 203,
+      "complete_like_pct": 19.9,
+      "median_length": 1191.0,
+      "top_host": "Malus domestica",
+      "top_sample_country": "China",
+      "taxonomy_terminal": "Foveavirus"
+    },
+    {
+      "organism": "Capillovirus mali",
+      "genus": "Capillovirus",
+      "n": 916,
+      "pct": 5.62,
+      "complete_like_n": 147,
+      "complete_like_pct": 16.05,
+      "median_length": 714.0,
+      "top_host": "Malus domestica",
+      "top_sample_country": "China",
+      "taxonomy_terminal": "Capillovirus"
+    },
+    {
+      "organism": "Cowpea mild mottle virus",
+      "genus": "Carlavirus",
+      "n": 877,
+      "pct": 5.38,
+      "complete_like_n": 72,
+      "complete_like_pct": 8.21,
+      "median_length": 696.0,
+      "top_host": "Glycine max",
+      "top_sample_country": "Brazil",
+      "taxonomy_terminal": "Carlavirus vignae"
+    },
+    {
+      "organism": "Grapevine virus A",
+      "genus": "Vitivirus",
+      "n": 745,
+      "pct": 4.57,
+      "complete_like_n": 158,
+      "complete_like_pct": 21.21,
+      "median_length": 750.0,
+      "top_host": "Vitis vinifera",
+      "top_sample_country": "United States",
+      "taxonomy_terminal": "Vitivirus alphavitis"
+    },
+    {
+      "organism": "Potato virus S",
+      "genus": "Carlavirus",
+      "n": 622,
+      "pct": 3.82,
+      "complete_like_n": 240,
+      "complete_like_pct": 38.59,
+      "median_length": 983.0,
+      "top_host": "Solanum tuberosum",
+      "top_sample_country": "China",
+      "taxonomy_terminal": "Carlavirus sigmasolani"
+    },
+    {
+      "organism": "Cherry virus A",
+      "genus": "Capillovirus",
+      "n": 551,
+      "pct": 3.38,
+      "complete_like_n": 139,
+      "complete_like_pct": 25.23,
+      "median_length": 707.0,
+      "top_host": "Prunus avium",
+      "top_sample_country": "China",
+      "taxonomy_terminal": "Capillovirus alphavii"
+    },
+    {
+      "organism": "Potato virus M",
+      "genus": "Carlavirus",
+      "n": 499,
+      "pct": 3.06,
+      "complete_like_n": 158,
+      "complete_like_pct": 31.66,
+      "median_length": 1294.0,
+      "top_host": "Solanum tuberosum",
+      "top_sample_country": "China",
+      "taxonomy_terminal": "Carlavirus misolani"
+    },
+    {
+      "organism": "Citrus leaf blotch virus",
+      "genus": "Citrivirus",
+      "n": 374,
+      "pct": 2.29,
+      "complete_like_n": 67,
+      "complete_like_pct": 17.91,
+      "median_length": 1089.0,
+      "top_host": "Actinidia spp.",
+      "top_sample_country": "China",
+      "taxonomy_terminal": "Citrivirus citri"
+    },
+    {
+      "organism": "Grapevine virus B",
+      "genus": "Vitivirus",
+      "n": 370,
+      "pct": 2.27,
+      "complete_like_n": 131,
+      "complete_like_pct": 35.41,
+      "median_length": 925.0,
+      "top_host": "Vitis vinifera",
+      "top_sample_country": "South Africa",
+      "taxonomy_terminal": "Vitivirus betavitis"
+    },
+    {
+      "organism": "Blueberry scorch virus",
+      "genus": "Carlavirus",
+      "n": 311,
+      "pct": 1.91,
+      "complete_like_n": 11,
+      "complete_like_pct": 3.54,
+      "median_length": 976.0,
+      "top_host": "Vaccinium spp.",
+      "top_sample_country": "United States",
+      "taxonomy_terminal": "Carlavirus vaccinii"
+    },
+    {
+      "organism": "Citrus tatter leaf virus",
+      "genus": "Capillovirus",
+      "n": 303,
+      "pct": 1.86,
+      "complete_like_n": 48,
+      "complete_like_pct": 15.84,
+      "median_length": 714.0,
+      "top_host": "Citrus spp.",
+      "top_sample_country": "China",
+      "taxonomy_terminal": "Capillovirus mali"
+    },
+    {
+      "organism": "Banana mild mosaic virus",
+      "genus": "Banmivirus",
+      "n": 269,
+      "pct": 1.65,
+      "complete_like_n": 58,
+      "complete_like_pct": 21.56,
+      "median_length": 312.0,
+      "top_host": "Musa spp.",
+      "top_sample_country": "Democratic Republic of the Congo",
+      "taxonomy_terminal": "Banmivirus musae"
+    },
+    {
+      "organism": "Cherry green ring mottle virus",
+      "genus": "Robigovirus",
+      "n": 257,
+      "pct": 1.58,
+      "complete_like_n": 51,
+      "complete_like_pct": 19.84,
+      "median_length": 807.0,
+      "top_host": "Prunus avium",
+      "top_sample_country": "China",
+      "taxonomy_terminal": "Robigovirus viridiavii"
+    },
+    {
+      "organism": "Grapevine berry inner necrosis virus",
+      "genus": "Trichovirus",
+      "n": 215,
+      "pct": 1.32,
+      "complete_like_n": 96,
+      "complete_like_pct": 44.65,
+      "median_length": 968.0,
+      "top_host": "Vitis vinifera",
+      "top_sample_country": "China",
+      "taxonomy_terminal": "Trichovirus necroacini"
+    },
+    {
+      "organism": "Grapevine virus L",
+      "genus": "Vitivirus",
+      "n": 195,
+      "pct": 1.2,
+      "complete_like_n": 131,
+      "complete_like_pct": 67.18,
+      "median_length": 7594.0,
+      "top_host": "Vitis vinifera",
+      "top_sample_country": "South Africa",
+      "taxonomy_terminal": "Vitivirus lambdavitis"
+    },
+    {
+      "organism": "Grapevine virus H",
+      "genus": "Vitivirus",
+      "n": 194,
+      "pct": 1.19,
+      "complete_like_n": 102,
+      "complete_like_pct": 52.58,
+      "median_length": 7406.0,
+      "top_host": "Vitis vinifera",
+      "top_sample_country": "South Africa",
+      "taxonomy_terminal": "Vitivirus etavitis"
+    },
+    {
+      "organism": "Garlic common latent virus",
+      "genus": "Carlavirus",
+      "n": 190,
+      "pct": 1.17,
+      "complete_like_n": 46,
+      "complete_like_pct": 24.21,
+      "median_length": 960.0,
+      "top_host": "Allium sativum",
+      "top_sample_country": "China",
+      "taxonomy_terminal": "Carlavirus latensallii"
+    }
+  ],
+  "top_hosts": [
+    {
+      "name": "Vitis vinifera",
+      "n": 5456,
+      "pct_of_included": 33.47
+    },
+    {
+      "name": "Malus domestica",
+      "n": 1603,
+      "pct_of_included": 9.83
+    },
+    {
+      "name": "Prunus avium",
+      "n": 874,
+      "pct_of_included": 5.36
+    },
+    {
+      "name": "Solanum tuberosum",
+      "n": 832,
+      "pct_of_included": 5.1
+    },
+    {
+      "name": "Pyrus spp.",
+      "n": 792,
+      "pct_of_included": 4.86
+    },
+    {
+      "name": "Glycine max",
+      "n": 742,
+      "pct_of_included": 4.55
+    },
+    {
+      "name": "Actinidia spp.",
+      "n": 413,
+      "pct_of_included": 2.53
+    },
+    {
+      "name": "Allium sativum",
+      "n": 335,
+      "pct_of_included": 2.05
+    },
+    {
+      "name": "Vaccinium spp.",
+      "n": 312,
+      "pct_of_included": 1.91
+    },
+    {
+      "name": "Citrus spp.",
+      "n": 223,
+      "pct_of_included": 1.37
+    },
+    {
+      "name": "Prunus persica",
+      "n": 220,
+      "pct_of_included": 1.35
+    },
+    {
+      "name": "Solanum muricatum",
+      "n": 191,
+      "pct_of_included": 1.17
+    },
+    {
+      "name": "Chrysanthemum spp.",
+      "n": 111,
+      "pct_of_included": 0.68
+    },
+    {
+      "name": "Prunus spp.",
+      "n": 95,
+      "pct_of_included": 0.58
+    },
+    {
+      "name": "Prunus armeniaca",
+      "n": 92,
+      "pct_of_included": 0.56
+    },
+    {
+      "name": "Lilium spp.",
+      "n": 84,
+      "pct_of_included": 0.52
+    },
+    {
+      "name": "Humulus lupulus",
+      "n": 77,
+      "pct_of_included": 0.47
+    },
+    {
+      "name": "Musa spp.",
+      "n": 70,
+      "pct_of_included": 0.43
+    },
+    {
+      "name": "Prunus domestica",
+      "n": 68,
+      "pct_of_included": 0.42
+    },
+    {
+      "name": "Solanum lycopersicum",
+      "n": 64,
+      "pct_of_included": 0.39
+    }
+  ],
+  "n_hosts": 490,
+  "top_sample_countries": [
+    {
+      "name": "China",
+      "n": 3688,
+      "pct_of_included": 22.62
+    },
+    {
+      "name": "United States",
+      "n": 1265,
+      "pct_of_included": 7.76
+    },
+    {
+      "name": "South Africa",
+      "n": 1122,
+      "pct_of_included": 6.88
+    },
+    {
+      "name": "Brazil",
+      "n": 933,
+      "pct_of_included": 5.72
+    },
+    {
+      "name": "Russia",
+      "n": 810,
+      "pct_of_included": 4.97
+    },
+    {
+      "name": "India",
+      "n": 690,
+      "pct_of_included": 4.23
+    },
+    {
+      "name": "Italy",
+      "n": 534,
+      "pct_of_included": 3.28
+    },
+    {
+      "name": "France",
+      "n": 529,
+      "pct_of_included": 3.25
+    },
+    {
+      "name": "South Korea",
+      "n": 441,
+      "pct_of_included": 2.71
+    },
+    {
+      "name": "Turkey",
+      "n": 410,
+      "pct_of_included": 2.52
+    },
+    {
+      "name": "Poland",
+      "n": 400,
+      "pct_of_included": 2.45
+    },
+    {
+      "name": "Canada",
+      "n": 378,
+      "pct_of_included": 2.32
+    },
+    {
+      "name": "Australia",
+      "n": 308,
+      "pct_of_included": 1.89
+    },
+    {
+      "name": "Iran",
+      "n": 255,
+      "pct_of_included": 1.56
+    },
+    {
+      "name": "Greece",
+      "n": 249,
+      "pct_of_included": 1.53
+    },
+    {
+      "name": "Germany",
+      "n": 230,
+      "pct_of_included": 1.41
+    },
+    {
+      "name": "Hungary",
+      "n": 198,
+      "pct_of_included": 1.21
+    },
+    {
+      "name": "Slovakia",
+      "n": 169,
+      "pct_of_included": 1.04
+    },
+    {
+      "name": "Czech Republic",
+      "n": 168,
+      "pct_of_included": 1.03
+    },
+    {
+      "name": "Japan",
+      "n": 168,
+      "pct_of_included": 1.03
+    }
+  ],
+  "n_sample_countries": 102,
+  "top_submitter_countries": [
+    {
+      "name": "China",
+      "n": 3463,
+      "pct_of_included": 21.24
+    },
+    {
+      "name": "United States",
+      "n": 1344,
+      "pct_of_included": 8.24
+    },
+    {
+      "name": "South Africa",
+      "n": 1173,
+      "pct_of_included": 7.2
+    },
+    {
+      "name": "Canada",
+      "n": 1001,
+      "pct_of_included": 6.14
+    },
+    {
+      "name": "Brazil",
+      "n": 928,
+      "pct_of_included": 5.69
+    },
+    {
+      "name": "France",
+      "n": 798,
+      "pct_of_included": 4.9
+    },
+    {
+      "name": "Russia",
+      "n": 760,
+      "pct_of_included": 4.66
+    },
+    {
+      "name": "India",
+      "n": 701,
+      "pct_of_included": 4.3
+    },
+    {
+      "name": "South Korea",
+      "n": 652,
+      "pct_of_included": 4.0
+    },
+    {
+      "name": "Italy",
+      "n": 527,
+      "pct_of_included": 3.23
+    },
+    {
+      "name": "Poland",
+      "n": 449,
+      "pct_of_included": 2.75
+    },
+    {
+      "name": "Turkey",
+      "n": 364,
+      "pct_of_included": 2.23
+    },
+    {
+      "name": "Australia",
+      "n": 329,
+      "pct_of_included": 2.02
+    },
+    {
+      "name": "Czech Republic",
+      "n": 302,
+      "pct_of_included": 1.85
+    },
+    {
+      "name": "Iran",
+      "n": 275,
+      "pct_of_included": 1.69
+    },
+    {
+      "name": "Japan",
+      "n": 250,
+      "pct_of_included": 1.53
+    },
+    {
+      "name": "Greece",
+      "n": 246,
+      "pct_of_included": 1.51
+    },
+    {
+      "name": "Germany",
+      "n": 237,
+      "pct_of_included": 1.45
+    },
+    {
+      "name": "Hungary",
+      "n": 200,
+      "pct_of_included": 1.23
+    },
+    {
+      "name": "Slovakia",
+      "n": 198,
+      "pct_of_included": 1.21
+    }
+  ],
+  "n_submitter_countries": 72,
+  "completeness": {
+    "has_host": {
+      "n": 14666,
+      "pct": 89.96
+    },
+    "has_sample_country": {
+      "n": 15078,
+      "pct": 92.49
+    },
+    "has_submitter_country": {
+      "n": 16251,
+      "pct": 99.69
+    },
+    "has_collection_date": {
+      "n": 13129,
+      "pct": 80.54
+    },
+    "has_affiliation_text": {
+      "n": 16291,
+      "pct": 99.93
+    },
+    "has_ref_mention_country": {
+      "n": 5362,
+      "pct": 32.89
+    }
+  },
+  "year_source_counts": {
+    "collection_date": 13129,
+    "create_date": 3173
+  },
+  "year_collected_range": [
+    1928,
+    2026
+  ],
+  "year_created_range": [
+    1990,
+    2026
+  ],
+  "paired_n": 15065,
+  "mismatch_n": 1699,
+  "mismatch_pct": 11.28,
+  "mismatch_wilson95": [
+    10.78,
+    11.79
+  ],
+  "paired_fallback_n": 15075,
+  "mismatch_fallback_n": 1699,
+  "mismatch_fallback_pct": 11.27,
+  "mismatch_pairs_top": [
+    {
+      "sample_country": "China",
+      "submitter_country": "South Korea",
+      "n": 124
+    },
+    {
+      "sample_country": "China",
+      "submitter_country": "France",
+      "n": 102
+    },
+    {
+      "sample_country": "Tunisia",
+      "submitter_country": "Algeria",
+      "n": 84
+    },
+    {
+      "sample_country": "United States",
+      "submitter_country": "Poland",
+      "n": 57
+    },
+    {
+      "sample_country": "Germany",
+      "submitter_country": "Czech Republic",
+      "n": 56
+    },
+    {
+      "sample_country": "Kenya",
+      "submitter_country": "South Africa",
+      "n": 55
+    },
+    {
+      "sample_country": "Italy",
+      "submitter_country": "France",
+      "n": 49
+    },
+    {
+      "sample_country": "Russia",
+      "submitter_country": "Japan",
+      "n": 46
+    },
+    {
+      "sample_country": "United States",
+      "submitter_country": "Canada",
+      "n": 34
+    },
+    {
+      "sample_country": "Democratic Republic of the Congo",
+      "submitter_country": "Belgium",
+      "n": 25
+    },
+    {
+      "sample_country": "Ukraine",
+      "submitter_country": "Czech Republic",
+      "n": 25
+    },
+    {
+      "sample_country": "China",
+      "submitter_country": "New Zealand",
+      "n": 24
+    },
+    {
+      "sample_country": "China",
+      "submitter_country": "United Kingdom",
+      "n": 24
+    },
+    {
+      "sample_country": "Canada",
+      "submitter_country": "China",
+      "n": 23
+    },
+    {
+      "sample_country": "Australia",
+      "submitter_country": "Singapore",
+      "n": 22
+    }
+  ],
+  "country_audit": {
+    "included_n": 16302,
+    "sample_country_present_n": 15078,
+    "submitter_country_present_n": 16251,
+    "paired_n": 15065,
+    "sample_country_only_n": 13,
+    "submitter_country_only_n": 1186,
+    "neither_country_n": 38,
+    "mismatch_n": 1699,
+    "mismatch_pct_of_paired": 11.28,
+    "mismatch_wilson95": [
+      10.78,
+      11.79
+    ],
+    "reference_mention_sensitivity": "performed",
+    "paired_fallback_n": 15075,
+    "mismatch_fallback_n": 1699,
+    "mismatch_fallback_pct_of_paired": 11.27
+  },
+  "korea": {
+    "n": 441,
+    "pct_of_included": 2.71,
+    "complete_like_n": 81,
+    "complete_like_pct": 18.37,
+    "complete_like_wilson95": [
+      15.03,
+      22.25
+    ],
+    "partial_n": 360,
+    "partial_pct": 81.63,
+    "other_sample_country_n": 14637,
+    "other_sample_country_complete_like_n": 3478,
+    "other_sample_country_complete_like_pct": 23.76,
+    "missing_sample_country_n": 1224,
+    "missing_sample_country_complete_like_n": 752,
+    "missing_sample_country_complete_like_pct": 61.44,
+    "genera": [
+      {
+        "name": "Carlavirus",
+        "n": 132,
+        "pct_of_included": 0.81
+      },
+      {
+        "name": "Capillovirus",
+        "n": 110,
+        "pct_of_included": 0.67
+      },
+      {
+        "name": "Robigovirus",
+        "n": 55,
+        "pct_of_included": 0.34
+      },
+      {
+        "name": "Foveavirus",
+        "n": 54,
+        "pct_of_included": 0.33
+      },
+      {
+        "name": "Trichovirus",
+        "n": 40,
+        "pct_of_included": 0.25
+      },
+      {
+        "name": "Vitivirus",
+        "n": 23,
+        "pct_of_included": 0.14
+      },
+      {
+        "name": "Citrivirus",
+        "n": 14,
+        "pct_of_included": 0.09
+      },
+      {
+        "name": "Unclassified_or_other",
+        "n": 12,
+        "pct_of_included": 0.07
+      },
+      {
+        "name": "Prunevirus",
+        "n": 1,
+        "pct_of_included": 0.01
+      }
+    ],
+    "organisms": [
+      {
+        "name": "Capillovirus mali",
+        "n": 90,
+        "pct_of_included": 0.55
+      },
+      {
+        "name": "Garlic common latent virus",
+        "n": 33,
+        "pct_of_included": 0.2
+      },
+      {
+        "name": "Trichovirus mali",
+        "n": 30,
+        "pct_of_included": 0.18
+      },
+      {
+        "name": "Cherry green ring mottle virus",
+        "n": 30,
+        "pct_of_included": 0.18
+      },
+      {
+        "name": "Foveavirus mali",
+        "n": 29,
+        "pct_of_included": 0.18
+      },
+      {
+        "name": "Cherry necrotic rusty mottle virus",
+        "n": 23,
+        "pct_of_included": 0.14
+      },
+      {
+        "name": "Lily symptomless virus",
+        "n": 22,
+        "pct_of_included": 0.13
+      },
+      {
+        "name": "Nerine latent virus",
+        "n": 19,
+        "pct_of_included": 0.12
+      },
+      {
+        "name": "Daphne virus S",
+        "n": 16,
+        "pct_of_included": 0.1
+      },
+      {
+        "name": "Citrus leaf blotch virus",
+        "n": 12,
+        "pct_of_included": 0.07
+      },
+      {
+        "name": "Cherry virus A",
+        "n": 10,
+        "pct_of_included": 0.06
+      },
+      {
+        "name": "Grapevine rupestris stem pitting-associated virus",
+        "n": 10,
+        "pct_of_included": 0.06
+      },
+      {
+        "name": "Iris domestica betaflexivirus 1",
+        "n": 10,
+        "pct_of_included": 0.06
+      },
+      {
+        "name": "Asian prunus virus 2",
+        "n": 9,
+        "pct_of_included": 0.06
+      },
+      {
+        "name": "Shallot latent virus",
+        "n": 8,
+        "pct_of_included": 0.05
+      }
+    ],
+    "hosts": [
+      {
+        "name": "Prunus avium",
+        "n": 55,
+        "pct_of_included": 0.34
+      },
+      {
+        "name": "Malus domestica",
+        "n": 53,
+        "pct_of_included": 0.33
+      },
+      {
+        "name": "Vitis vinifera",
+        "n": 34,
+        "pct_of_included": 0.21
+      },
+      {
+        "name": "Pyrus pyrifolia",
+        "n": 31,
+        "pct_of_included": 0.19
+      },
+      {
+        "name": "Prunus persica",
+        "n": 31,
+        "pct_of_included": 0.19
+      },
+      {
+        "name": "Allium ampeloprasum",
+        "n": 28,
+        "pct_of_included": 0.17
+      },
+      {
+        "name": "Cnidium officinale",
+        "n": 26,
+        "pct_of_included": 0.16
+      },
+      {
+        "name": "Pyrus spp.",
+        "n": 16,
+        "pct_of_included": 0.1
+      },
+      {
+        "name": "Daphne odora",
+        "n": 14,
+        "pct_of_included": 0.09
+      },
+      {
+        "name": "Allium sativum",
+        "n": 13,
+        "pct_of_included": 0.08
+      }
+    ],
+    "submitter_countries": [
+      {
+        "name": "South Korea",
+        "n": 434,
+        "pct_of_included": 2.66
+      },
+      {
+        "name": "Taiwan",
+        "n": 6,
+        "pct_of_included": 0.04
+      },
+      {
+        "name": "Germany",
+        "n": 1,
+        "pct_of_included": 0.01
+      }
+    ],
+    "paired_n": 441,
+    "mismatch_n": 7,
+    "year_range": [
+      1999,
+      2026
+    ]
+  },
+  "genus_complete_chi2": {
+    "chi2": 230.6,
+    "dof": 9,
+    "p": 1.2279172937638423e-44,
+    "cramers_v": 0.12,
+    "n_records": 15963,
+    "genera": [
+      "Banmivirus",
+      "Capillovirus",
+      "Carlavirus",
+      "Citrivirus",
+      "Foveavirus",
+      "Prunevirus",
+      "Robigovirus",
+      "Tepovirus",
+      "Trichovirus",
+      "Vitivirus"
+    ],
+    "excluded": "Unclassified/other and named genera with fewer than 30 records"
+  },
+  "batch_exclusion": {
+    "largest_pair_sample_country": "China",
+    "largest_pair_submitter_country": "South Korea",
+    "largest_pair_n": 124,
+    "largest_pair_pct_of_mismatch": 7.3,
+    "mismatch_excluding_largest_pair_n": 1575,
+    "paired_excluding_largest_pair_n": 14941,
+    "mismatch_excluding_largest_pair_pct": 10.54,
+    "mismatch_excluding_largest_pair_wilson95": [
+      10.06,
+      11.04
+    ],
+    "cluster_bootstrap": {
+      "n_batches": 2221,
+      "n_boot": 10000,
+      "seed": 20261225,
+      "mean_pct": 11.32,
+      "ci95_pct": [
+        8.58,
+        14.53
+      ]
+    },
+    "korea_complete_like_cluster_bootstrap": {
+      "n_batches": 161,
+      "n_boot": 10000,
+      "seed": 20261225,
+      "mean_pct": 18.5,
+      "ci95_pct": [
+        11.78,
+        26.72
+      ]
+    }
+  },
+  "threshold_sensitivity": [
+    {
+      "lower_bound_nt": 5400,
+      "complete_like_n": 4444,
+      "complete_like_pct": 27.26
+    },
+    {
+      "lower_bound_nt": 5600,
+      "complete_like_n": 4316,
+      "complete_like_pct": 26.48
+    },
+    {
+      "lower_bound_nt": 5800,
+      "complete_like_n": 4311,
+      "complete_like_pct": 26.44
+    },
+    {
+      "lower_bound_nt": 6000,
+      "complete_like_n": 4300,
+      "complete_like_pct": 26.38
+    }
+  ],
+  "genus_threshold_sensitivity": {
+    "rule": "0.85 x median annotated complete genome length per named genus (>=10 such records), else 5,800 nt; upper bound 9,600 nt",
+    "complete_like_n": 4274,
+    "complete_like_pct": 26.22,
+    "korea_complete_like_n": 80,
+    "korea_complete_like_pct": 18.14,
+    "band_5400_5799_n": 133,
+    "band_5400_5799_top_organism": "Cowpea mild mottle virus",
+    "band_5400_5799_top_organism_n": 110,
+    "band_5600_5799_n": 5,
+    "annotated_complete_genome_n": 3009,
+    "annotated_complete_genome_below_5800_n": 1
+  },
+  "korea_submitter": {
+    "n": 652,
+    "pct_of_included": 4.0,
+    "complete_like_n": 257,
+    "complete_like_pct": 39.42,
+    "sample_countries": [
+      {
+        "name": "South Korea",
+        "n": 434,
+        "pct_of_included": 2.66
+      },
+      {
+        "name": "China",
+        "n": 124,
+        "pct_of_included": 0.76
+      },
+      {
+        "name": "Nepal",
+        "n": 14,
+        "pct_of_included": 0.09
+      },
+      {
+        "name": "Italy",
+        "n": 7,
+        "pct_of_included": 0.04
+      },
+      {
+        "name": "Australia",
+        "n": 4,
+        "pct_of_included": 0.02
+      },
+      {
+        "name": "United States",
+        "n": 3,
+        "pct_of_included": 0.02
+      },
+      {
+        "name": "India",
+        "n": 3,
+        "pct_of_included": 0.02
+      },
+      {
+        "name": "Bangladesh",
+        "n": 2,
+        "pct_of_included": 0.01
+      },
+      {
+        "name": "Germany",
+        "n": 2,
+        "pct_of_included": 0.01
+      },
+      {
+        "name": "Mexico",
+        "n": 2,
+        "pct_of_included": 0.01
+      },
+      {
+        "name": "Taiwan",
+        "n": 2,
+        "pct_of_included": 0.01
+      },
+      {
+        "name": "Jordan",
+        "n": 1,
+        "pct_of_included": 0.01
+      },
+      {
+        "name": "Luxembourg",
+        "n": 1,
+        "pct_of_included": 0.01
+      },
+      {
+        "name": "Slovakia",
+        "n": 1,
+        "pct_of_included": 0.01
+      },
+      {
+        "name": "Japan",
+        "n": 1,
+        "pct_of_included": 0.01
+      },
+      {
+        "name": "Canada",
+        "n": 1,
+        "pct_of_included": 0.01
+      }
+    ],
+    "missing_sample_country_n": 50,
+    "both_sample_and_submitter_korea_n": 434,
+    "paired_n": 602,
+    "mismatch_n": 168,
+    "china_sample_n": 124,
+    "china_sample_complete_like_n": 116,
+    "china_sample_organisms": [
+      {
+        "name": "Garlic latent virus",
+        "n": 72,
+        "pct_of_included": 0.44
+      },
+      {
+        "name": "Garlic common latent virus",
+        "n": 36,
+        "pct_of_included": 0.22
+      },
+      {
+        "name": "Capillovirus mali",
+        "n": 5,
+        "pct_of_included": 0.03
+      },
+      {
+        "name": "Panax ginseng flexivirus 1",
+        "n": 2,
+        "pct_of_included": 0.01
+      },
+      {
+        "name": "Citrus leaf blotch virus",
+        "n": 2,
+        "pct_of_included": 0.01
+      },
+      {
+        "name": "Trichovirus mali",
+        "n": 2,
+        "pct_of_included": 0.01
+      },
+      {
+        "name": "Grapevine berry inner necrosis virus",
+        "n": 1,
+        "pct_of_included": 0.01
+      },
+      {
+        "name": "Cherry virus A",
+        "n": 1,
+        "pct_of_included": 0.01
+      },
+      {
+        "name": "Trichosanthes tepovirus A",
+        "n": 1,
+        "pct_of_included": 0.01
+      },
+      {
+        "name": "Karelinia prunevirus A",
+        "n": 1,
+        "pct_of_included": 0.01
+      }
+    ],
+    "china_sample_top_host": [
+      {
+        "name": "Allium sativum",
+        "n": 108,
+        "pct_of_included": 0.66
+      }
+    ],
+    "china_sample_largest_batch_n": 108,
+    "genera": [
+      {
+        "name": "Carlavirus",
+        "n": 265,
+        "pct_of_included": 1.63
+      },
+      {
+        "name": "Capillovirus",
+        "n": 128,
+        "pct_of_included": 0.79
+      },
+      {
+        "name": "Robigovirus",
+        "n": 58,
+        "pct_of_included": 0.36
+      },
+      {
+        "name": "Foveavirus",
+        "n": 58,
+        "pct_of_included": 0.36
+      },
+      {
+        "name": "Trichovirus",
+        "n": 43,
+        "pct_of_included": 0.26
+      },
+      {
+        "name": "Tepovirus",
+        "n": 28,
+        "pct_of_included": 0.17
+      },
+      {
+        "name": "Vitivirus",
+        "n": 26,
+        "pct_of_included": 0.16
+      },
+      {
+        "name": "Citrivirus",
+        "n": 21,
+        "pct_of_included": 0.13
+      },
+      {
+        "name": "Unclassified_or_other",
+        "n": 19,
+        "pct_of_included": 0.12
+      },
+      {
+        "name": "Prunevirus",
+        "n": 4,
+        "pct_of_included": 0.02
+      }
+    ],
+    "organisms": [
+      {
+        "name": "Capillovirus mali",
+        "n": 107,
+        "pct_of_included": 0.66
+      },
+      {
+        "name": "Garlic latent virus",
+        "n": 75,
+        "pct_of_included": 0.46
+      },
+      {
+        "name": "Garlic common latent virus",
+        "n": 74,
+        "pct_of_included": 0.45
+      },
+      {
+        "name": "Trichovirus mali",
+        "n": 32,
+        "pct_of_included": 0.2
+      },
+      {
+        "name": "Cherry green ring mottle virus",
+        "n": 30,
+        "pct_of_included": 0.18
+      },
+      {
+        "name": "Foveavirus mali",
+        "n": 29,
+        "pct_of_included": 0.18
+      },
+      {
+        "name": "Cherry necrotic rusty mottle virus",
+        "n": 26,
+        "pct_of_included": 0.16
+      },
+      {
+        "name": "Lily symptomless virus",
+        "n": 23,
+        "pct_of_included": 0.14
+      },
+      {
+        "name": "Nerine latent virus",
+        "n": 21,
+        "pct_of_included": 0.13
+      },
+      {
+        "name": "Daphne virus S",
+        "n": 18,
+        "pct_of_included": 0.11
+      },
+      {
+        "name": "Citrus leaf blotch virus",
+        "n": 16,
+        "pct_of_included": 0.1
+      },
+      {
+        "name": "Cherry virus A",
+        "n": 11,
+        "pct_of_included": 0.07
+      },
+      {
+        "name": "Iris domestica betaflexivirus 1",
+        "n": 10,
+        "pct_of_included": 0.06
+      },
+      {
+        "name": "Grapevine rupestris stem pitting-associated virus",
+        "n": 10,
+        "pct_of_included": 0.06
+      },
+      {
+        "name": "Asian prunus virus 2",
+        "n": 9,
+        "pct_of_included": 0.06
+      }
+    ]
+  },
+  "canada_audit": {
+    "submitter_n": 1001,
+    "sample_n": 378,
+    "both_n": 338,
+    "missing_sample_country_n": 596,
+    "missing_sample_country_pct_of_submitter": 59.54,
+    "missing_sample_complete_like_n": 588,
+    "missing_sample_complete_like_pct": 98.66,
+    "paired_n": 405,
+    "mismatch_n": 67,
+    "complete_like_n": 693,
+    "complete_like_pct": 69.23,
+    "cfia_affiliation_n": 658,
+    "missing_sample_cfia_n": 591,
+    "share_of_all_missing_sample_country_pct": 48.69,
+    "organisms": [
+      {
+        "name": "Grapevine rupestris stem pitting-associated virus",
+        "n": 311,
+        "pct_of_included": 1.91
+      },
+      {
+        "name": "Cherry virus A",
+        "n": 155,
+        "pct_of_included": 0.95
+      },
+      {
+        "name": "Grapevine Pinot gris virus",
+        "n": 133,
+        "pct_of_included": 0.82
+      },
+      {
+        "name": "Foveavirus mali",
+        "n": 122,
+        "pct_of_included": 0.75
+      },
+      {
+        "name": "Trichovirus mali",
+        "n": 51,
+        "pct_of_included": 0.31
+      },
+      {
+        "name": "Potato virus S",
+        "n": 28,
+        "pct_of_included": 0.17
+      },
+      {
+        "name": "Blueberry scorch virus",
+        "n": 24,
+        "pct_of_included": 0.15
+      },
+      {
+        "name": "Cherry green ring mottle virus",
+        "n": 24,
+        "pct_of_included": 0.15
+      },
+      {
+        "name": "Capillovirus mali",
+        "n": 19,
+        "pct_of_included": 0.12
+      },
+      {
+        "name": "Potato virus M",
+        "n": 17,
+        "pct_of_included": 0.1
+      }
+    ],
+    "sample_countries": [
+      {
+        "name": "Canada",
+        "n": 338,
+        "pct_of_included": 2.07
+      },
+      {
+        "name": "United States",
+        "n": 34,
+        "pct_of_included": 0.21
+      },
+      {
+        "name": "Bangladesh",
+        "n": 16,
+        "pct_of_included": 0.1
+      },
+      {
+        "name": "Italy",
+        "n": 11,
+        "pct_of_included": 0.07
+      },
+      {
+        "name": "Taiwan",
+        "n": 1,
+        "pct_of_included": 0.01
+      },
+      {
+        "name": "Netherlands",
+        "n": 1,
+        "pct_of_included": 0.01
+      },
+      {
+        "name": "Ghana",
+        "n": 1,
+        "pct_of_included": 0.01
+      },
+      {
+        "name": "Germany",
+        "n": 1,
+        "pct_of_included": 0.01
+      },
+      {
+        "name": "Ecuador",
+        "n": 1,
+        "pct_of_included": 0.01
+      },
+      {
+        "name": "United Kingdom",
+        "n": 1,
+        "pct_of_included": 0.01
+      }
+    ]
+  },
+  "earliest_collection": {
+    "year": 1928,
+    "accession_version": "MZ296928.1",
+    "organism": "Potato virus S",
+    "collection_date": "Feb-1928",
+    "sample_country": "Colombia",
+    "host": "Solanum phureja",
+    "seq_length": 8497,
+    "create_date": "2022/09/23",
+    "n_in_earliest_year": 1,
+    "second_earliest_year": 1939,
+    "median_collection_year": 2016.0,
+    "pre_1990_n": 54
+  },
+  "legacy_fallback_numbers": {
+    "identified": 16571,
+    "included": 16341,
+    "complete_like": 4312,
+    "partial": 12021,
+    "mismatch": "1,274/10,433 = 12.21%"
+  }
+}

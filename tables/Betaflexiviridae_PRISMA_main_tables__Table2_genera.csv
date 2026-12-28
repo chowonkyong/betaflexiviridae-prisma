@@ -1,0 +1,17 @@
+Genus,Records,% of included,Complete-like,Complete-like % within genus,Partial,Outliers,Median length (nt),Organism labels,Top organism label,Top organism records
+Carlavirus,3886,23.84,1036,26.66,2847,3,947.5,130,Cowpea mild mottle virus,877
+Foveavirus,3614,22.17,1037,28.69,2573,4,1157,34,Grapevine rupestris stem pitting-associated virus,2298
+Trichovirus,3050,18.71,655,21.48,2395,0,676.5,24,Grapevine Pinot gris virus,1585
+Vitivirus,2244,13.77,709,31.6,1535,0,642,37,Grapevine virus A,745
+Capillovirus,1848,11.34,398,21.54,1450,0,714,20,Capillovirus mali,916
+Robigovirus,545,3.34,127,23.3,418,0,807,10,Cherry green ring mottle virus,257
+Citrivirus,389,2.39,80,20.57,309,0,1089,10,Citrus leaf blotch virus,374
+Unclassified/other,303,1.86,101,33.33,201,1,1240,91,Yam virus Y,87
+Banmivirus,272,1.67,61,22.43,211,0,312,3,Banana mild mosaic virus,269
+Tepovirus,71,0.44,53,74.65,18,0,6623,28,Potato virus T,24
+Prunevirus,44,0.27,28,63.64,16,0,7949,7,apricot vein clearing associated virus,22
+Chordovirus,13,0.08,11,84.62,2,0,8145,8,Lettuce chordovirus 1,3
+Divavirus,10,0.06,8,80,2,0,6942,4,Hardenbergia virus A,4
+Wamavirus,7,0.04,3,42.86,4,0,2664,1,Watermelon virus A,7
+Ravavirus,4,0.02,2,50,2,0,5940.5,1,Ribes americanum virus A,4
+Sustrivirus,2,0.01,2,100,0,0,8146,1,Sugarcane striate mosaic-associated virus,2

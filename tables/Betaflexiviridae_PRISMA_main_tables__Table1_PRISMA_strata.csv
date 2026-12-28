@@ -1,0 +1,13 @@
+Stage / stratum,Records,Note
+"Identified (Betaflexiviridae[Organism], NCBI nuccore, 2026-12-25)",16581,
+Excluded: duplicate accession version,0,
+Excluded: non-Betaflexiviridae taxonomy,0,
+Excluded: patent sequence (division PAT or patent number),70,
+Excluded: synthetic/vector/unclassified/environmental/metagenome noise,0,
+Excluded: sequence length <200 nt,209,
+Included,16302,
+"Complete-like (5,800–9,600 nt)",4311,26.44% of included
+  of which annotated complete genome/sequence,3086,
+  of which size range only,1225,
+"Partial (<5,800 nt)",11983,73.51% of included
+"Length outlier (>9,600 nt)",8,0.05% of included

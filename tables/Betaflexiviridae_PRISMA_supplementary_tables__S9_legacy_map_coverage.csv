@@ -1,0 +1,41 @@
+organism_label,legacy_mapped_name_not_MSL_verified,suspect_flag,records,taxonomy_terminal_mode
+grapevine rupestris stem pitting-associated virus,Foveavirus rupestris,False,2298,Foveavirus rupestris
+grapevine pinot gris virus,Trichovirus pinoti,False,1585,Trichovirus pinovitis
+cowpea mild mottle virus,Carlavirus vignae,False,877,Carlavirus vignae
+grapevine virus a,Vitivirus vitis,False,745,Vitivirus alphavitis
+potato virus s,Carlavirus ssolani,False,622,Carlavirus sigmasolani
+cherry virus a,Capillovirus cerasi,False,551,Capillovirus alphavii
+potato virus m,Carlavirus solani,False,499,Carlavirus misolani
+citrus leaf blotch virus,Citrivirus citri,False,374,Citrivirus citri
+grapevine virus b,Vitivirus bivitidis,False,370,Vitivirus betavitis
+blueberry scorch virus,Carlavirus vaccinii,False,311,Carlavirus vaccinii
+citrus tatter leaf virus,Capillovirus citri,False,303,Capillovirus mali
+banana mild mosaic virus,Robigovirus musae,False,269,Banmivirus musae
+cherry green ring mottle virus,Robigovirus pruni,False,257,Robigovirus viridiavii
+grapevine berry inner necrosis virus,Trichovirus necrosis,False,215,Trichovirus necroacini
+grapevine virus l,Vitivirus duodecimumvitis,True,195,Vitivirus lambdavitis
+grapevine virus h,Vitivirus septimumvitis,False,194,Vitivirus etavitis
+garlic common latent virus,Carlavirus latensallii,False,190,Carlavirus latensallii
+chrysanthemum virus b,Carlavirus chrysanthemi,False,189,Carlavirus betachrysanthemi
+grapevine virus e,Vitivirus quartumvitis,False,165,Vitivirus epsilonvitis
+cherry necrotic rusty mottle virus,Robigovirus cerasi,False,157,Robigovirus necroavii
+grapevine virus f,Vitivirus quintumvitis,False,157,Vitivirus phivitis
+grapevine virus t,Foveavirus tafae,True,136,Foveavirus tafvitis
+shallot latent virus,Carlavirus allii,False,135,Carlavirus latensascalonici
+garlic latent virus,Carlavirus latentallii,False,122,Carlavirus latensascalonici
+lily symptomless virus,Carlavirus lilii,False,99,Carlavirus lilii
+actinidia virus a,Vitivirus actinidiae,False,92,Vitivirus alphactinidiae
+nerine latent virus,Carlavirus nerinis,False,74,Carlavirus latensnerinis
+actinidia virus b,Vitivirus bactinidiae,True,64,Vitivirus betactinidiae
+grapevine virus i,Vitivirus octavumvitis,False,61,Vitivirus iotavitis
+grapevine virus g,Vitivirus sextumvitis,False,54,Vitivirus gammavitis
+sweet potato chlorotic fleck virus,Carlavirus ipomoeae,False,51,Carlavirus chloroipomoeae
+pea streak virus,Carlavirus pisi,False,48,Carlavirus pisi
+grapevine virus d,Vitivirus tertiumvitis,False,39,Vitivirus deltavitis
+hop mosaic virus,Carlavirus humulimosaic,True,33,Carlavirus humuli
+hop latent virus,Carlavirus humuli,False,30,Carlavirus latenshumuli
+peach mosaic virus,Trichovirus persicae,False,19,Trichovirus persicae
+apple green crinkle associated virus,Foveavirus mali,False,10,Foveavirus
+apple stem grooving virus,Capillovirus mali,False,1,Capillovirus
+apple chlorotic leaf spot virus,Trichovirus mali,False,0,
+apple mosaic / chlorotic leaf spot complex,Trichovirus mali,True,0,

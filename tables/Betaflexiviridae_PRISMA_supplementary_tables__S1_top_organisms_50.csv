@@ -1,0 +1,51 @@
+organism,genus,n,pct,complete_like_n,complete_like_pct,median_length,top_host,top_sample_country,taxonomy_terminal
+Grapevine rupestris stem pitting-associated virus,Foveavirus,2298,14.1,684,29.77,928,Vitis vinifera,South Africa,Foveavirus rupestris
+Grapevine Pinot gris virus,Trichovirus,1585,9.72,339,21.39,588,Vitis vinifera,Italy,Trichovirus pinovitis
+Trichovirus mali,Trichovirus,1116,6.85,155,13.89,684,Malus domestica,China,Trichovirus
+Foveavirus mali,Foveavirus,1020,6.26,203,19.9,1191,Malus domestica,China,Foveavirus
+Capillovirus mali,Capillovirus,916,5.62,147,16.05,714,Malus domestica,China,Capillovirus
+Cowpea mild mottle virus,Carlavirus,877,5.38,72,8.21,696,Glycine max,Brazil,Carlavirus vignae
+Grapevine virus A,Vitivirus,745,4.57,158,21.21,750,Vitis vinifera,United States,Vitivirus alphavitis
+Potato virus S,Carlavirus,622,3.82,240,38.59,983,Solanum tuberosum,China,Carlavirus sigmasolani
+Cherry virus A,Capillovirus,551,3.38,139,25.23,707,Prunus avium,China,Capillovirus alphavii
+Potato virus M,Carlavirus,499,3.06,158,31.66,1294,Solanum tuberosum,China,Carlavirus misolani
+Citrus leaf blotch virus,Citrivirus,374,2.29,67,17.91,1089,Actinidia spp.,China,Citrivirus citri
+Grapevine virus B,Vitivirus,370,2.27,131,35.41,925,Vitis vinifera,South Africa,Vitivirus betavitis
+Blueberry scorch virus,Carlavirus,311,1.91,11,3.54,976,Vaccinium spp.,United States,Carlavirus vaccinii
+Citrus tatter leaf virus,Capillovirus,303,1.86,48,15.84,714,Citrus spp.,China,Capillovirus mali
+Banana mild mosaic virus,Banmivirus,269,1.65,58,21.56,312,Musa spp.,Democratic Republic of the Congo,Banmivirus musae
+Cherry green ring mottle virus,Robigovirus,257,1.58,51,19.84,807,Prunus avium,China,Robigovirus viridiavii
+Grapevine berry inner necrosis virus,Trichovirus,215,1.32,96,44.65,968,Vitis vinifera,China,Trichovirus necroacini
+Grapevine virus L,Vitivirus,195,1.2,131,67.18,7594,Vitis vinifera,South Africa,Vitivirus lambdavitis
+Grapevine virus H,Vitivirus,194,1.19,102,52.58,7406,Vitis vinifera,South Africa,Vitivirus etavitis
+Garlic common latent virus,Carlavirus,190,1.17,46,24.21,960,Allium sativum,China,Carlavirus latensallii
+Chrysanthemum virus B,Carlavirus,189,1.16,27,14.29,696,Chrysanthemum spp.,India,Carlavirus betachrysanthemi
+Grapevine virus E,Vitivirus,165,1.01,48,29.09,676,Vitis vinifera,China,Vitivirus epsilonvitis
+Cherry necrotic rusty mottle virus,Robigovirus,157,0.96,30,19.11,804,Prunus avium,India,Robigovirus necroavii
+Grapevine virus F,Vitivirus,157,0.96,37,23.57,597,Vitis vinifera,Greece,Vitivirus phivitis
+Grapevine virus T,Foveavirus,136,0.83,82,60.29,8636.5,Vitis vinifera,Russia,Foveavirus tafvitis
+Shallot latent virus,Carlavirus,135,0.83,13,9.63,705,Allium sativum,Indonesia,Carlavirus latensascalonici
+Garlic latent virus,Carlavirus,122,0.75,77,63.11,8353.5,Allium sativum,China,Carlavirus latensascalonici
+Lily symptomless virus,Carlavirus,99,0.61,22,22.22,885,Lilium spp.,China,Carlavirus lilii
+actinidia virus A,Vitivirus,92,0.56,7,7.61,597,Actinidia spp.,China,Vitivirus alphactinidiae
+Yam virus Y,Unclassified_or_other,87,0.53,2,2.3,310,Dioscorea alata,France,Betaflexiviridae
+Nerine latent virus,Carlavirus,74,0.45,21,28.38,891,Narcissus sp,South Korea,Carlavirus latensnerinis
+actinidia virus B,Vitivirus,64,0.39,6,9.38,597,Actinidia spp.,China,Vitivirus betactinidiae
+Grapevine virus I,Vitivirus,61,0.37,13,21.31,514,Vitis vinifera,United States,Vitivirus iotavitis
+Cherry virus Turkey,Robigovirus,60,0.37,3,5,699,Prunus avium,Turkey,Robigovirus
+Grapevine virus G,Vitivirus,54,0.33,9,16.67,564,Vitis vinifera,Croatia,Vitivirus gammavitis
+Sweet potato chlorotic fleck virus,Carlavirus,51,0.31,18,35.29,1761,Ipomoea batatas,Uganda,Carlavirus chloroipomoeae
+Pea streak virus,Carlavirus,48,0.29,14,29.17,675.5,Medicago sativa,United States,Carlavirus pisi
+rubber tree virus 1,Capillovirus,42,0.26,42,100,6811,Hevea brasiliensis,China,Capillovirus uniheveae
+cherry latent virus 1,Trichovirus,40,0.25,8,20,592,Prunus avium,Turkey,Trichovirus latensavii
+Grapevine virus D,Vitivirus,39,0.24,4,10.26,401,Vitis vinifera,Tunisia,Vitivirus deltavitis
+Grapevine Kizil Sapak virus,Unclassified_or_other,38,0.23,15,39.47,1238,Vitis vinifera,China,Betaflexiviridae
+Cherry rusty mottle associated virus,Robigovirus,33,0.2,20,60.61,8390,Prunus avium,United States,Robigovirus robigomaculae
+Hop mosaic virus,Carlavirus,33,0.2,8,24.24,1455,Humulus lupulus,Australia,Carlavirus humuli
+Hop latent virus,Carlavirus,30,0.18,13,43.33,979,Humulus lupulus,Italy,Carlavirus latenshumuli
+Cherry twisted leaf associated virus,Robigovirus,29,0.18,16,55.17,8424,Prunus avium,United States,Robigovirus tortifoliae
+Asian prunus virus 2,Foveavirus,27,0.17,11,40.74,1203,Prunus persica,China,Foveavirus duoasiaticum
+Chrysanthemum virus R,Carlavirus,27,0.17,8,29.63,1157,Chrysanthemum spp.,Russia,Carlavirus rhochrysanthemi
+Potato virus H,Carlavirus,27,0.17,10,37.04,1269,Solanum tuberosum,China,Carlavirus chisolani
+papaya mottle-associated virus,Carlavirus,26,0.16,6,23.08,400.5,Carica papaya,Kenya,Carlavirus maculapapayae
+Potato virus T,Tepovirus,24,0.15,12,50,4565,Solanum tuberosum,Bolivia,Tepovirus tafsolani

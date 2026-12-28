@@ -1,0 +1,10 @@
+{
+  "retrieval_date": "2026-12-25",
+  "database": "NCBI nuccore via E-utilities (esearch/esummary/efetch GBSeq XML, bases 1-1)",
+  "search_term": "Betaflexiviridae[Organism]",
+  "esearch_count": 16581,
+  "records_written": 16581,
+  "email_parameter": "wonkyongcho@example.com",
+  "tool_parameter": "Betaflexiviridae_PRISMA",
+  "sequences_stored": false
+}

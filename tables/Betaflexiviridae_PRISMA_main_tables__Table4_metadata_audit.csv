@@ -1,0 +1,17 @@
+Metadata / audit item,Records,% of included (unless stated)
+Host present,14666,89.96
+Sample country present,15078,92.49
+Submitter country present (Direct Submission affiliation),16251,99.69
+Affiliation text present (any),16291,99.93
+Collection date present,13129,80.54
+Analysis year source: collection date,13129,80.54
+Analysis year source: create date substituted,3173,19.46
+Paired sample and submitter country (comparison denominator),15065,92.41
+Excluded from comparison: sample country only,13,0.08
+Excluded from comparison: submitter country only,1186,7.28
+Excluded from comparison: neither country,38,0.23
+Country mismatch (primary),1699,11.28% of paired (95% CI 10.78–11.79)
+"Country mismatch excluding largest discordant pair (China sample, South Korea submitter, 124 records)",1575,10.54% of 14941 paired (95% CI 10.06–11.04)
+Country mismatch cluster bootstrap 95% CI (batch = affiliation + submission date),1699,"8.58–14.53% (2221 batches, 10000 resamples)"
+Reference mention fallback sensitivity: paired,15075,92.47
+Reference mention fallback sensitivity: country mismatch,1699,11.27% of paired

@@ -1,0 +1,27 @@
+{
+  "title": "A PRISMA-style check of public Betaflexiviridae sequence records: completeness, metadata and country discordance",
+  "upload_type": "dataset",
+  "description": "Record-level metadata, ICTV MSL41 species assignment tables, figures, tables and analysis scripts for a PRISMA-style check of 16,581 NCBI Betaflexiviridae sequence records retrieved on 25 December 2026; 16,302 records included.",
+  "creators": [
+    {
+      "name": "Choi, Hoseong"
+    },
+    {
+      "name": "Lee, Bong Choon"
+    },
+    {
+      "name": "Cho, Won Kyong"
+    }
+  ],
+  "keywords": [
+    "Betaflexiviridae",
+    "PRISMA",
+    "NCBI",
+    "metadata",
+    "ICTV",
+    "plant virus"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "1.0.0"
+}
