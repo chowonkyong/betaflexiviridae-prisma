@@ -16,7 +16,10 @@ added on 28 December 2026.
 ## Contents
 
 - `data/` record-level raw, included (with ICTV assignment) and excluded
-  tables (TSV), ICTV mapping and audit tables, summary numbers.
+  tables (TSV), ICTV mapping and audit tables, summary numbers. The two
+  largest tables are split into `*.partNN.tsv` files, each with the header
+  row; concatenate the data rows to restore them, for example:
+  `head -1 data/betaflexiviridae_raw_20261225.tsv.part01.tsv > raw.tsv && tail -n +2 -q data/betaflexiviridae_raw_20261225.tsv.part*.tsv >> raw.tsv`
 - `scripts/` retrieval, analysis, manuscript, numeric audit and ICTV
   species audit scripts, in numbered order.
 - `tables/` main and supplementary tables as CSV (one file per sheet).
